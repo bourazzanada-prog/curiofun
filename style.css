@@ -1,0 +1,541 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #fffdf8;
+    color: #30304f;
+}
+
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #39345f;
+}
+
+.logo span:last-child {
+    color: #8d65db;
+}
+
+.logo-icon {
+    margin-right: 5px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    font-weight: 800;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #8d65db;
+}
+
+.nav-button {
+    background-color: #8d65db;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 30px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.main-button:hover {
+    background-color: #7048bd;
+    transform: translateY(-3px);
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 65px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(120deg, #f0eaff, #fff3e7);
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.welcome-label,
+.section-label {
+    display: inline-block;
+    color: #8d65db;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.12;
+    color: #333052;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #9269df;
+}
+
+.hero-content > p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #68657c;
+    max-width: 470px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #8d65db;
+    color: white;
+    padding: 17px 27px;
+    border-radius: 35px;
+    font-weight: 900;
+    box-shadow: 0 7px 18px rgba(141,101,219,0.25);
+    transition: 0.3s;
+}
+
+.hero-info {
+    display: flex;
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.hero-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hero-info strong {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 23px;
+    color: #8d65db;
+}
+
+.hero-info small {
+    font-size: 12px;
+    color: #77738a;
+    font-weight: 800;
+}
+
+
+/* MASCOT */
+
+.hero-mascot {
+    position: relative;
+    width: 390px;
+    min-width: 290px;
+    text-align: center;
+}
+
+.mascot-circle {
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #c9b2ff, #f4c5e8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 15px 35px rgba(120,85,180,0.15);
+}
+
+.mascot {
+    font-size: 155px;
+    filter: drop-shadow(0 10px 5px rgba(0,0,0,0.08));
+    animation: float 3s ease-in-out infinite;
+}
+
+.mascot-name {
+    margin-top: 18px;
+}
+
+.mascot-name span {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #7250b9;
+}
+
+.mascot-name p {
+    color: #77738a;
+    font-weight: 700;
+}
+
+.speech-bubble {
+    position: absolute;
+    top: 25px;
+    right: -20px;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 20px 20px 20px 3px;
+    font-weight: 800;
+    font-size: 14px;
+    color: #62518c;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.sparkle {
+    position: absolute;
+    color: #f2b83f;
+    font-size: 35px;
+}
+
+.sparkle-one {
+    top: 10px;
+    left: 15px;
+}
+
+.sparkle-two {
+    bottom: 100px;
+    right: 5px;
+}
+
+.sparkle-three {
+    top: 130px;
+    left: -15px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* WORLDS SECTION */
+
+.worlds-section {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 39px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 span {
+    color: #8d65db;
+}
+
+.section-heading p {
+    color: #858195;
+    margin-bottom: 45px;
+}
+
+.worlds-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.world-card {
+    padding: 28px 23px;
+    border-radius: 25px;
+    text-align: left;
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.world-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.forest {
+    background-color: #e8f8e9;
+    border-color: #c6ebcb;
+}
+
+.castle {
+    background-color: #f0eaff;
+    border-color: #ded0ff;
+}
+
+.village {
+    background-color: #fff1df;
+    border-color: #ffe0ba;
+}
+
+.world-image {
+    font-size: 75px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.level {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: white;
+    font-size: 11px;
+    font-weight: 900;
+    color: #7661a6;
+    margin-bottom: 13px;
+}
+
+.world-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.world-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #77738a;
+    min-height: 70px;
+}
+
+.world-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 18px 0;
+    font-size: 12px;
+    font-weight: 900;
+    color: #6d6580;
+}
+
+.world-button {
+    display: block;
+    text-align: center;
+    background: white;
+    padding: 13px;
+    border-radius: 15px;
+    font-weight: 900;
+    color: #7250b9;
+    transition: 0.3s;
+}
+
+.world-button:hover {
+    background: #8d65db;
+    color: white;
+}
+
+
+/* REWARDS SECTION */
+
+.rewards-section {
+    margin: 20px 8% 80px;
+    padding: 55px 8%;
+    border-radius: 30px;
+    background: linear-gradient(120deg, #fff0cf, #ffe4e9);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.reward-text {
+    max-width: 500px;
+}
+
+.reward-text h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.reward-text h2 span {
+    color: #e69b43;
+}
+
+.reward-text p {
+    line-height: 1.8;
+    color: #77738a;
+}
+
+.reward-visual {
+    text-align: center;
+}
+
+.reward-tree {
+    font-size: 105px;
+}
+
+.reward-stars {
+    font-size: 25px;
+    margin: 10px;
+}
+
+.reward-message {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: 900;
+    color: #a87538;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #393452;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-info {
+        justify-content: center;
+    }
+
+    .worlds-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rewards-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .nav-button {
+        font-size: 12px;
+        padding: 10px 15px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .hero-mascot {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .mascot-circle {
+        width: 240px;
+        height: 240px;
+    }
+
+    .mascot {
+        font-size: 120px;
+    }
+
+    .speech-bubble {
+        right: 0;
+        top: 0;
+        font-size: 11px;
+    }
+
+    .hero-info {
+        gap: 18px;
+    }
+
+    .worlds-container {
+        grid-template-columns: 1fr;
+    }
+
+    .worlds-section {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .rewards-section {
+        margin: 15px 5% 50px;
+        padding: 40px 7%;
+    }
+
+    footer {
+        justify-content: center;
+        text-align: center;
+    }
+}
